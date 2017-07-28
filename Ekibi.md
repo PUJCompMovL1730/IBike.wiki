@@ -7,7 +7,7 @@ Felipe Jimenez
 Luis David Zarate
 Cristian Hernández
 
-Foto:![weed](http://data.whicdn.com/images/65346633/large.jpg)
+
 
 
 
