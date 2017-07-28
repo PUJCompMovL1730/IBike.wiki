@@ -1,5 +1,12 @@
 Bienvenidos a nuestro grupo Ekibi!
+
+
+
 Nuestra aplicación es Ibike.
+
+
+
+
 Nuestro equipo:
 Juan Sebastián Gómez
 Andres Camilo Mogollon
