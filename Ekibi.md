@@ -9,9 +9,17 @@ Nuestra aplicación es Ibike.
 
 Nuestro equipo:
 Juan Sebastián Gómez
+
+
 Andres Camilo Mogollon
+
+
 Felipe Jimenez
+
+
 Luis David Zarate
+
+
 Cristian Hernández
 
 
