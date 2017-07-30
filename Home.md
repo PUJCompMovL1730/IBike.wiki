@@ -1,1 +1,2 @@
-Bienvenidos a la wiki de Ekibi, dirígete a la siguiente pestaña para obtener información importante !
+Bienvenidos a la wiki de Ekibi
+> [¿Quíenes somos?](https://github.com/PUJCompMovL1730/IBike/wiki/Ekibi) 
