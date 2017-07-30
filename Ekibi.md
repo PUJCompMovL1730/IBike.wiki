@@ -3,7 +3,7 @@
 ## Nuestro equipo:
 - Juan Sebastián Gómez
 - Andres Camilo Mogollon
-- Felipe Jimenez
+- Felipe Jiménez
 - Luis David Zárate
 - Cristian Hernández
 
