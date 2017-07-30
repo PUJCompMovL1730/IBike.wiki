@@ -22,3 +22,16 @@ Soy estudiante de ingeniería de sistemas de la pontificia universidad Javeriana
 * SQL
 
 
+Felipe Jiménez,
+Estudiante de ingeniería de sistemas de la pontificia universidad Javeriana cursando actualmente séptimo semestre. Como áreas de énfasis de mi carrera he trabajado principalmente en desarrollo y construcción de software. Considero como mis habilidades más destacadas el manejo de bases de datos y la programación. 
+
+### Lenguajes de programación
+* C++
+* Java
+* Python
+* PHP
+* Javascript
+* SQL
+
+
+
