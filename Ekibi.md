@@ -61,7 +61,11 @@ Soy estudiante de 8 semestre de ingeniería de sistemas. Apasionado de la comput
 # Lenguajes de Programación
 
 *C
+
 *C++
+
 *Java
+
 *SQL
+
 *PHP
