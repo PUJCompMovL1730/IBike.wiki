@@ -39,6 +39,6 @@ Soy estudiante de ingeniería de sistemas de la Pontificia Universidad Javeriana
 # Lenguajes de programación
 * C++
 * JAVA
-*Python
-*C
+* Python
+* C
 
