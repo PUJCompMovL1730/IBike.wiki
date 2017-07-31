@@ -51,3 +51,17 @@ Las áreas de desarrollo en las cuales he tenido la oportunidad de participar ha
 * C++
 * Java
 * SQL
+
+
+Juan Sebastián Gómez López
+
+Soy estudiante de 8 semestre de ingeniería de sistemas. Apasionado de la computación móvil y el desarrollo de aplicaciones móviles. Me enfoco en los sistemas de información y la seguridad informática.
+
+
+# Lenguajes de Programación
+
+*C
+*C++
+*Java
+*SQL
+*PHP
