@@ -42,3 +42,12 @@ Soy estudiante de ingeniería de sistemas de la Pontificia Universidad Javeriana
 * Python
 * C
 
+Cristian Julián Hernández Hernández, 
+Estudiante de Ingeniería de sistemas de la pontificia universidad javeriana, actualmente cursando octavo semestre.
+Las áreas de desarrollo en las cuales he tenido la oportunidad de participar han sido el desarrollo y construcción de software. El énfasis que me encuentro cursando es Redes y Sistemas Distribuidos, con un enfoque en la seguridad informática.
+
+### Lenguajes de programación
+* C
+* C++
+* Java
+* SQL
