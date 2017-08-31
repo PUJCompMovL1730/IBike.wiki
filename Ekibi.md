@@ -1,10 +1,10 @@
 # Bienvenidos a nuestro grupo Ekibi!
-
+![](https://raw.githubusercontent.com/PUJCompMovL1730/IBike/master/Ekibi.jpeg)
 ## Nuestro equipo:
 - Juan Sebastián Gómez
 - Andres Camilo Mogollon
-- Felipe Jiménez
 - Luis David Zárate
+- Felipe Jiménez
 - Cristian Hernández
 
 Somos estudiantes de ingeniería de sistemas, nos encontramos cursando entre séptimo y octavo semestre. Nos parece importante tener conocimiento en el área de desarrollo de aplicaciones móviles, ya que en el mundo es bien sabido que las aplicaciones móviles se encuentran en auge, y para una organización se han vuelto indispensables para mantener un contacto directo con sus clientes.
